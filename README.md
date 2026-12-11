@@ -12,6 +12,10 @@ Günlük hayatı ve iş süreçlerini kolaylaştıran, gizlilik odaklı ve ücre
 - 📱 [qr-studio](https://github.com/buurakosee/qr-studio): QR kod, WhatsApp linki, Wi-Fi kartı ve dijital kartvizit (vCard) oluşturucu ([canlı demo](https://buurakosee.github.io/qr-studio/))
 - 📝 [cv-builder](https://github.com/buurakosee/cv-builder): Kayıt ve ödeme duvarı olmadan ATS uyumlu PDF CV oluşturucu ([canlı demo](https://buurakosee.github.io/cv-builder/))
 - 🎥 [screen-recorder](https://github.com/buurakosee/screen-recorder): Kurulumsuz ve filigransız tarayıcı içi ekran & kamera kaydedici ([canlı demo](https://buurakosee.github.io/screen-recorder/))
+- 🔐 [text-pass-tools](https://github.com/buurakosee/text-pass-tools): Kriptografik parola üretici ve satır bazlı metin karşılaştırıcı ([canlı demo](https://buurakosee.github.io/text-pass-tools/))
+
+### Antigravity Eklentisi & MCP Uygulaması
+- ⚡ [hesaplayici](https://github.com/buurakosee/hesaplayici): Antigravity için yerel çoklu AI kota, tükenme tahmini, tema seçici, paralel Multi-AI Arena ve MCP köprüsü (`ask_claude` / `ask_chatgpt` / `ask_ollama`)
 
 ### İş, Finans & Diğer Projeler
 - 🧾 [invoice-generator](https://github.com/buurakosee/invoice-generator): Canlı A4 önizlemeli teklif, fatura ve proforma oluşturucu ([canlı demo](https://buurakosee.github.io/invoice-generator/))
