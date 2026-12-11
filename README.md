@@ -16,7 +16,8 @@ Günlük hayatı ve iş süreçlerini kolaylaştıran, gizlilik odaklı ve ücre
 
 ### Antigravity Eklentisi & Canlı Yayın Oyunu
 - ⚡ [hesaplayici](https://github.com/buurakosee/hesaplayici): Antigravity için yerel çoklu AI kota, tükenme tahmini, tema seçici, paralel Multi-AI Arena ve MCP köprüsü (`ask_claude` / `ask_chatgpt` / `ask_ollama`)
-- 🌶️ [cigkofte-live](https://github.com/buurakosee/cigkofte-live): TikTok canlı yayın beğeni, yorum ve hediyeleriyle oynanan interaktif OBS Çiğköfte Ustası oyunu
+- 🌶️ [cigkofte-live](https://github.com/buurakosee/cigkofte-live): TikTok canlı yayın beğeni, yorum ve hediyeleriyle oynanan 3D OBS Çiğköfte Ustası oyunu
+- 🚐 [dolmus-yarisi-3d](https://github.com/buurakosee/dolmus-yarisi-3d): Three.js ile Kırmızı vs Mavi TikTok canlı yayın 3D Dolmuş Yarışı oyunu (korna & Türkçe replikli)
 
 ### İş, Finans & Diğer Projeler
 - 🧾 [invoice-generator](https://github.com/buurakosee/invoice-generator): Canlı A4 önizlemeli teklif, fatura ve proforma oluşturucu ([canlı demo](https://buurakosee.github.io/invoice-generator/))
