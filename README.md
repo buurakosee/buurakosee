@@ -11,6 +11,7 @@ Günlük hayatı ve iş süreçlerini kolaylaştıran, gizlilik odaklı ve ücre
 - 🖼️ [image-toolkit](https://github.com/buurakosee/image-toolkit): Toplu görsel sıkıştırıcı, WebP/JPEG/PNG dönüştürücü & EXIF temizleyici ([canlı demo](https://buurakosee.github.io/image-toolkit/))
 - 📱 [qr-studio](https://github.com/buurakosee/qr-studio): QR kod, WhatsApp linki, Wi-Fi kartı ve dijital kartvizit (vCard) oluşturucu ([canlı demo](https://buurakosee.github.io/qr-studio/))
 - 📝 [cv-builder](https://github.com/buurakosee/cv-builder): Kayıt ve ödeme duvarı olmadan ATS uyumlu PDF CV oluşturucu ([canlı demo](https://buurakosee.github.io/cv-builder/))
+- 🎥 [screen-recorder](https://github.com/buurakosee/screen-recorder): Kurulumsuz ve filigransız tarayıcı içi ekran & kamera kaydedici ([canlı demo](https://buurakosee.github.io/screen-recorder/))
 
 ### İş, Finans & Diğer Projeler
 - 🧾 [invoice-generator](https://github.com/buurakosee/invoice-generator): Canlı A4 önizlemeli teklif, fatura ve proforma oluşturucu ([canlı demo](https://buurakosee.github.io/invoice-generator/))
