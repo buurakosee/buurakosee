@@ -14,8 +14,9 @@ Günlük hayatı ve iş süreçlerini kolaylaştıran, gizlilik odaklı ve ücre
 - 🎥 [screen-recorder](https://github.com/buurakosee/screen-recorder): Kurulumsuz ve filigransız tarayıcı içi ekran & kamera kaydedici ([canlı demo](https://buurakosee.github.io/screen-recorder/))
 - 🔐 [text-pass-tools](https://github.com/buurakosee/text-pass-tools): Kriptografik parola üretici ve satır bazlı metin karşılaştırıcı ([canlı demo](https://buurakosee.github.io/text-pass-tools/))
 
-### Antigravity Eklentisi & MCP Uygulaması
+### Antigravity Eklentisi & Canlı Yayın Oyunu
 - ⚡ [hesaplayici](https://github.com/buurakosee/hesaplayici): Antigravity için yerel çoklu AI kota, tükenme tahmini, tema seçici, paralel Multi-AI Arena ve MCP köprüsü (`ask_claude` / `ask_chatgpt` / `ask_ollama`)
+- 🌶️ [cigkofte-live](https://github.com/buurakosee/cigkofte-live): TikTok canlı yayın beğeni, yorum ve hediyeleriyle oynanan interaktif OBS Çiğköfte Ustası oyunu
 
 ### İş, Finans & Diğer Projeler
 - 🧾 [invoice-generator](https://github.com/buurakosee/invoice-generator): Canlı A4 önizlemeli teklif, fatura ve proforma oluşturucu ([canlı demo](https://buurakosee.github.io/invoice-generator/))
