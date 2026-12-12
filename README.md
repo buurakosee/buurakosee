@@ -14,7 +14,8 @@ Günlük hayatı ve iş süreçlerini kolaylaştıran, gizlilik odaklı ve ücre
 - 🎥 [screen-recorder](https://github.com/buurakosee/screen-recorder): Kurulumsuz ve filigransız tarayıcı içi ekran & kamera kaydedici ([canlı demo](https://buurakosee.github.io/screen-recorder/))
 - 🔐 [text-pass-tools](https://github.com/buurakosee/text-pass-tools): Kriptografik parola üretici ve satır bazlı metin karşılaştırıcı ([canlı demo](https://buurakosee.github.io/text-pass-tools/))
 
-### Antigravity Eklentisi & Canlı Yayın Oyunu
+### Antigravity Eklentisi & Canlı Yayın Araçları / Oyunları
+- 🎬 [kickpulse-obs](https://github.com/buurakosee/kickpulse-obs): Kick.com için TikTok Live tarzı gelişmiş OBS overlay paketi ve yönetim paneli (Gelen Kişi/KICKs/Abone alertleri, Para/Hedef barı, Çarkıfelek, Subathon, VS kapışma, Combo & TTS)
 - ⚡ [hesaplayici](https://github.com/buurakosee/hesaplayici): Antigravity için yerel çoklu AI kota, tükenme tahmini, tema seçici, paralel Multi-AI Arena ve MCP köprüsü (`ask_claude` / `ask_chatgpt` / `ask_ollama`)
 - 🌶️ [cigkofte-live](https://github.com/buurakosee/cigkofte-live): TikTok canlı yayın beğeni, yorum ve hediyeleriyle oynanan 3D OBS Çiğköfte Ustası oyunu
 - 🚐 [dolmus-yarisi-3d](https://github.com/buurakosee/dolmus-yarisi-3d): Three.js ile Kırmızı vs Mavi TikTok canlı yayın 3D Dolmuş Yarışı oyunu (korna & Türkçe replikli)
